@@ -7,12 +7,15 @@ This Python program counts the number of words in a given sentence entered by th
 It uses Python’s built-in string methods to split the sentence into words and then counts them.
 
 ⚙️ Source Code
+
 sentence = input("Enter sentence: ")
 
 words = sentence.split()
 
 print("Number of words:", len(words))
+
 🧠 How It Works
+
 1️⃣ Take Input from User
 sentence = input("Enter sentence: ")
 The user enters a full sentence.
